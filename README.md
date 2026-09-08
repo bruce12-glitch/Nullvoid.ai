@@ -81,15 +81,6 @@ node scripts/qa/browser-qa.mjs   # headless-browser page sweep (needs: npx playw
 3. CI already gates `main`: every push runs typecheck → lint → unit tests → build
 
 
-components/     canvas (3D), editor (2D + AI sidebar), dashboard, ui
-lib/ai/         design engine, spec engine, model fallback, delta patcher
-lib/collab/     Liveblocks facade + solo-mode engine (the dual-mode core)
-lib/            runtime detection, rate limiting, db, auth-ui facade
-prisma/         schema + migrations
-scripts/qa/     Playwright E2E suites (pages, interactions, AI flow, multiplayer)
-trigger/        background job definitions (optional path)
-```
-
 ## Known Limitations
 
 - Gemini free tier: 20 requests/day/model — the fallback chain stretches this, but sustained team usage needs a paid key

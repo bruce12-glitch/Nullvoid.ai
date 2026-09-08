@@ -80,10 +80,7 @@ node scripts/qa/browser-qa.mjs   # headless-browser page sweep (needs: npx playw
 2. **Vercel** — import this repo, paste your `.env` values as Environment Variables, deploy
 3. CI already gates `main`: every push runs typecheck → lint → unit tests → build
 
-## Project Structure
 
-```
-app/            routes + API (projects, canvas, specs, 5 AI endpoints, auth, health)
 components/     canvas (3D), editor (2D + AI sidebar), dashboard, ui
 lib/ai/         design engine, spec engine, model fallback, delta patcher
 lib/collab/     Liveblocks facade + solo-mode engine (the dual-mode core)

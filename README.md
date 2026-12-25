@@ -4,7 +4,7 @@
 
 ![Editor with AI-generated architecture](docs/screenshots/editor-with-nodes.png)
 
-## 🔗 Live Demo
+## Live Demo
 
 > **[nullvoid-ai.vercel.app](#deployment)** — *(deploy in ~15 min, see [Deployment](#deployment))*
 >
@@ -58,8 +58,8 @@ The parts I'd want a code reviewer to look at:
 ## Getting Started
 
 ```bash
-git clone https://github.com/bruce12-glitch/nullvoid.AI.git
-cd nullvoid.AI
+git clone https://github.com/bruce12-glitch/Nullvoid.ai.git
+cd Nullvoid.ai
 bash scripts/dev-setup.sh      # local Postgres + deps + migrations
 cp .env.example .env           # set DATABASE_URL + GOOGLE_GENERATIVE_AI_API_KEY
 npm run dev
